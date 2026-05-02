@@ -3,8 +3,7 @@
 A modern, responsive portfolio website showcasing my work as an Information Technology undergraduate at SRM Institute of Science and Technology. 
 
 ## 🚀 Live Demo
-[Insert your GitHub Pages Link Here]
-
+https://vasian22.github.io/vasian-portfolio/
 ## 🛠️ Technical Stack
 * **Frontend:** HTML5, CSS3 (Modern UI/UX), JavaScript (ES6+)
 * **Tools:** Git/GitHub, AWS S3 , Microsoft Excel
