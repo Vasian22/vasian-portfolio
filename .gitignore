@@ -1,0 +1,13 @@
+# OS Metadata
+.DS_Store
+Thumbs.db
+
+# IDE Folders
+.vscode/
+.idea/
+
+# Node modules (in case you transition to React later)
+node_modules/
+
+# Local environment files
+.env
