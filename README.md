@@ -20,5 +20,5 @@ A modern, responsive portfolio website showcasing my work as an Information Tech
 * NPTEL: Big Data Computing, Computer Architecture, and Privacy & Security in Social Media
 
 ## 📬 Contact
-* **LinkedIn:** [Your LinkedIn Profile URL]
+* **LinkedIn:** [www.linkedin.com/in/vasian-t-413733337]
 * **Email:** remoyazh@gmail.com
