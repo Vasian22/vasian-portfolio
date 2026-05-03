@@ -321,3 +321,16 @@ footer {
     height: 250px;
   }
 }
+.hero-btns {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+/* Ensure the buttons stack on small screens */
+@media (max-width: 768px) {
+  .hero-btns {
+    flex-direction: column;
+    align-items: center;
+  }
+}
