@@ -1,23 +1,21 @@
-# Vasian T | Personal Portfolio
+# Vasian | Portfolio
 
-A modern, responsive portfolio website showcasing my work as an Information Technology undergraduate at SRM Institute of Science and Technology. 
+My portfolio, built as a VS Code-style window: a file explorer, tabs, a welcome page and a problems panel.
 
-## 🚀 Live Demo
-https://vasian22.github.io/vasian-portfolio/
-## 🛠️ Technical Stack
-* **Frontend:** HTML5, CSS3 (Modern UI/UX), JavaScript (ES6+)
-* **Tools:** Git/GitHub, AWS S3 , Microsoft Excel
-* **Design:** Clean typography, smooth scrolling, and dark/light mode functionality
+**Live site:** https://vasian22.github.io/YOUR-REPO/
 
-## 📂 Key Projects
-* **Cloud-Based Secure File Management System:** Implemented AWS S3 integration with IP-based access control and usage analytics.
-* **Energy Consumption Analysis:** Data-driven project focused on identifying trends, data validation, and structured reporting.
-* **Election and Voting Management System:** Built using XAMPP and PHP, focusing on data flow integrity and user role documentation.
+## What's inside
+- `secure-file-vault`: FastAPI and AWS S3 file API with access logging and pytest
+- `weather-etl`: Airflow, Docker Compose and Postgres pipeline with a Streamlit dashboard
+- `energy-analysis`: pandas, PostgreSQL and SQL analysis of 2 million rows of household power data
+- `voting-database`: PostgreSQL schema and practice queries for an election app
 
-## 📜 Certifications
-* Oracle Fusion Cloud Applications CX Process Essentials (Mar 2025)
-* NPTEL: Big Data Computing, Computer Architecture, and Privacy & Security in Social Media
+## Files
+- `index.html`: the whole site, with no build step and no dependencies
+- `photo.jpg` and `resume.pdf`: shown on the welcome page and the resume tab
 
-## 📬 Contact
-* **LinkedIn:** [www.linkedin.com/in/vasian-t-413733337]
-* **Email:** remoyazh@gmail.com
+## Run locally
+Open `index.html` in a browser.
+
+## Contact
+remoyazh@gmail.com | [LinkedIn](https://www.linkedin.com/in/vasian-t-413733337/)
