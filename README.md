@@ -2,7 +2,7 @@
 
 My portfolio, built as a VS Code-style window: a file explorer, tabs, a welcome page and a problems panel.
 
-**Live site:** https://vasian22.github.io/YOUR-REPO/
+**Live site:** https://vasian22.github.io/vasian-portfolio/
 
 ## What's inside
 - `secure-file-vault`: FastAPI and AWS S3 file API with access logging and pytest
